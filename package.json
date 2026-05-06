@@ -1,0 +1,23 @@
+{
+  "name": "projects",
+  "version": "1.0.0",
+  "description": "a number guessing game",
+  "homepage": "https://github.com/diyadhardev/number-guessing-game#readme",
+  "bugs": {
+    "url": "https://github.com/diyadhardev/number-guessing-game/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/diyadhardev/number-guessing-game.git"
+  },
+  "license": "ISC",
+  "author": "diya",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
