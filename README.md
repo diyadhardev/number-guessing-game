@@ -6,6 +6,10 @@ A simple command-line number guessing game implemented in Node.js.
 
 This project runs a small interactive game where the player attempts to guess a randomly chosen number. It's implemented in JavaScript and executed with Node.js.
 
+## Project Reference
+
+- **Roadmap.sh**: https://roadmap.sh/projects/number-guessing-game
+
 ## Prerequisites
 
 - Node.js (v14 or later recommended)
